@@ -1,0 +1,75 @@
+.search-section {
+  margin-bottom: 60px;
+}
+
+.search-section h2 {
+  font-size: 18px;
+  margin-bottom: 20px;
+  color: #fff;
+}
+
+.recommendations-carousel {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  padding-bottom: 10px;
+  scroll-behavior: smooth;
+}
+
+.recommendations-carousel::-webkit-scrollbar {
+  height: 4px;
+}
+
+.recommendations-carousel::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+}
+
+.recommendations-carousel::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.3);
+  border-radius: 10px;
+}
+
+.recommendations-carousel::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.5);
+}
+
+.movie-card-item {
+  flex: 0 0 auto;
+  width: 140px;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.movie-card-item:hover {
+  transform: scale(1.05);
+}
+
+.movie-image {
+  width: 100%;
+  aspect-ratio: 2/3;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.movie-card-item h3 {
+  font-size: 13px;
+  color: #fff;
+  margin: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  line-height: 1.4;
+}
+
+@media (max-width: 768px) {
+  .search-section {
+    margin-bottom: 40px;
+  }
+
+  .movie-card-item {
+    width: 120px;
+  }
+}
